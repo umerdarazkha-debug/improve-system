@@ -89,6 +89,10 @@ node ~/.claude/skills/improve-system/digest.mjs --days 30 --out digest.md
 
 Inspired by the `improve-system` command in the [BuildPartner plugin](https://github.com/austinmarchese/buildpartner-plugin). This is a separate version with no third-party service and no extra account. Claude Code's built-in `/insights` report pairs well with it.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. More free tools are on [my site](https://umerdarazkha-debug.github.io/#tools).
+
 ## License
 
 MIT. Use it, change it, share it.
